@@ -1,0 +1,20 @@
+body {
+    background-color: #eef6fb;
+}
+
+.navbar {
+    background-color: #4da6ff;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.btn-primary {
+    background-color: #4da6ff;
+    border: none;
+}
+
+.text-soft {
+    color: #2c3e50;
+}
