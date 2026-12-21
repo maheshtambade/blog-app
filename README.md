@@ -1,6 +1,6 @@
 #### Blog App
 
-A full-Stack blog application built using Core PHP and MySQL.
+A full-Stack Blog application built using Core PHP and MySQL.
 
 ## Features
 - User Authentication
